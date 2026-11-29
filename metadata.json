@@ -1,0 +1,6 @@
+{
+  "name": "EnglishAce",
+  "description": "Offline-first English mastery companion with curated vocabulary flashcards, spaced repetition, grammar lessons, interactive quizzes, word builder puzzles, and on-device pronunciation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">EnglishAce</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_vocab">Vocabulary</string>
+    <string name="nav_grammar">Grammar</string>
+    <string name="nav_practice">Practice</string>
+    <string name="offline_badge">100% Offline Ready</string>
+    <string name="word_of_the_day">Word of the Day</string>
+    <string name="flashcards_action">Study Flashcards</string>
+    <string name="pronounce_word">Pronounce word</string>
+    <string name="search_vocab_hint">Search words, meanings, or synonyms…</string>
+    <string name="empty_vocab_title">No matching words</string>
+    <string name="empty_vocab_body">Try clearing your search or choosing another filter chip.</string>
+</resources>
